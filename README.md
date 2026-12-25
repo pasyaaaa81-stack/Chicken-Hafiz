@@ -162,5 +162,3 @@ Chicken_Hafiz_InfinityFree_Ready/
   - Pastikan Anda sudah mengimpor [hafidz_db.sql](hafidz_db.sql) ke phpMyAdmin dan nama database di [config/env.php](config/env.php) sesuai (`hafidz_db` untuk lokal).
 - **Akses lokal memakai port custom (mis. `localhost:8081`)**:
   - Tambahkan host tersebut ke daftar `$isLocalhost` di [config/env.php](config/env.php) agar aplikasi tetap menggunakan konfigurasi database lokal.
-#   C h i c k e n - H a f i z  
- 
