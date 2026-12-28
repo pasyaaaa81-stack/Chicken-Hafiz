@@ -81,18 +81,6 @@ if (isset($_POST['login'])) {
             align-items: center;
             gap: 8px;
         }
-        .demo-note {
-            margin-top: 20px;
-            padding: 12px 14px;
-            background: #f8fafc;
-            border: 1px dashed #cbd5e0;
-            border-radius: 10px;
-            font-size: 12px;
-            color: var(--text-muted);
-            line-height: 1.6;
-            text-align: center;
-        }
-        .demo-note strong { color: var(--text-main); }
     </style>
 </head>
 <body class="login-body">
@@ -125,12 +113,6 @@ if (isset($_POST['login'])) {
         <button type="submit" name="login">
             MASUK <i class="fas fa-sign-in-alt"></i>
         </button>
-
-        <div class="demo-note">
-            <div><strong>Akun Default Sistem:</strong></div>
-            <div>Owner: <code>admin</code> / <code>admin123</code></div>
-            <div>Kasir: <code>kasir</code> / <code>kasir123</code></div>
-        </div>
     </form>
 </div>
 
