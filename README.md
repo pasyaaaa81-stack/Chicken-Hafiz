@@ -43,6 +43,13 @@ Aplikasi **Point of Sale (POS)** dan manajemen operasional restoran/ayam geprek 
 
 ---
 
+## Diagram Sistem
+
+- [Use Case Diagram Chicken Hafiz POS](Use_Case_Diagram_Chicken_Hafiz.png)
+- [Entity Relationship Diagram (ERD) Chicken Hafiz POS](ERD_Chicken_Hafiz.png)
+
+---
+
 ## Struktur Proyek
 
 ```text
